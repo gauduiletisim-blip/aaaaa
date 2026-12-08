@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#071b2b">
+  <title>Yönetim Merkezi — GAU MARINE CLUB</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/admin.css"><script src="/admin.js" defer></script>
+</head>
+<body>
+  <header class="admin-topbar">
+    <a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 42 42"><path d="M21 4.5v20.2M21 9.5l-9 8.2M21 9.5l9 8.2M7 24.5c2.5 7.3 7 11 14 11s11.5-3.7 14-11H7Z"/><path d="M12.5 27.5h17M16 31.5h10"/></svg></span><span class="brand-name">GAU <b>MARINE CLUB</b><small>GIRNE AMERICAN UNIVERSITY</small></span></a>
+    <div class="admin-head-right"><span class="admin-indicator"><i></i> YÖNETİM MERKEZİ</span><a href="/">← Etkinlik sayfası</a></div>
+  </header>
+  <main class="admin-main">
+    <section class="login-card" id="loginCard">
+      <div class="login-emblem">⚓</div><div class="overline">GAU MARINE CLUB / YÖNETİCİ GİRİŞİ</div><h1>Yönetim <em>merkezi.</em></h1><p>Etkinlik rezervasyonlarını ve Son Işık görselini buradan yönet.</p>
+      <form id="loginForm"><label>YÖNETİCİ ŞİFRESİ<input id="adminPassword" type="password" autocomplete="current-password" placeholder="Yönetici şifresi" required></label><p class="error" id="loginError" role="alert"></p><button type="submit" id="loginButton">GİRİŞ YAP <span>↗</span></button></form>
+      <div class="login-foot">GAU MARINE CLUB CODING.</div>
+    </section>
+
+    <section class="dashboard" id="dashboard" hidden>
+      <div class="dashboard-heading"><div><div class="overline">GAU MARINE CLUB / ETKİNLİK YÖNETİMİ</div><h1>Etkinlik <em>yönetimi.</em></h1><p>Son Işık gösterimi için rezervasyonları ve afiş görselini yönet.</p></div><button class="logout-button" id="logoutButton">OTURUMU KAPAT ↗</button></div>
+      <div class="stat-grid">
+        <article class="stat-card"><span>TOPLAM KAYIT</span><strong id="totalReservations">0</strong><small>Oluşturulan rezervasyon</small></article>
+        <article class="stat-card"><span>AKTİF KAYIT</span><strong id="activeReservations">0</strong><small>İptal edilmemiş kayıt</small></article>
+        <article class="stat-card"><span>AYRILAN KOLTUK</span><strong id="reservedSeats">0</strong><small>Aktif rezervasyonlardaki koltuk</small></article>
+        <article class="stat-card"><span>SALON KAPASİTESİ</span><strong>72</strong><small>12 sıra × (3 sol + 3 sağ)</small></article>
+      </div>
+
+      <section class="poster-manager">
+        <div class="poster-copy"><div class="overline">ETKİNLİK GÖRSELİ</div><h2>Son Işık <em>afişi.</em></h2><p>Buradan yüklediğin görsel ana sayfadaki Son Işık alanında otomatik gösterilir. PNG, JPG veya WebP · En fazla 4 MB.</p><label class="upload-button" for="posterFile">GÖRSEL SEÇ <span>＋</span></label><input id="posterFile" type="file" accept="image/png,image/jpeg,image/webp" hidden><button class="save-image-button" id="savePosterButton" disabled>GÖRSELİ YAYINLA ↗</button><p class="upload-status" id="uploadStatus" role="status">Henüz yeni görsel seçilmedi.</p></div>
+        <div class="poster-preview-wrap"><div class="preview-label">ANA SAYFA ÖN İZLEMESİ</div><img id="posterPreview" src="/assets/son-isik-default.svg" alt="Son Işık afiş ön izlemesi"></div>
+      </section>
+
+      <section class="table-card"><div class="table-heading"><div><h2>Rezervasyon kayıtları</h2><p>Yeni kayıtlar burada listelenir. İptal edilen koltuklar yeniden müsait olur.</p></div><button id="refreshButton" class="refresh-button">↻ <span>YENİLE</span></button></div><div class="table-scroll"><table><thead><tr><th>REZERVASYON</th><th>KATILIMCI</th><th>TARİH / SAAT</th><th>KOLTUKLAR</th><th>DURUM</th><th></th></tr></thead><tbody id="reservationRows"><tr><td colspan="6" class="empty-row">Henüz rezervasyon bulunmuyor.</td></tr></tbody></table></div></section>
+      <div class="admin-footer">GAU MARINE CLUB CODING.</div>
+    </section>
+  </main>
+  <div class="admin-toast" id="adminToast" role="status"></div>
+</body>
+</html>

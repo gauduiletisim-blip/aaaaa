@@ -1,0 +1,12 @@
+{
+  "name": "gau-marine-club-son-isik",
+  "version": "5.0.0",
+  "private": true,
+  "description": "GAU Marine Club Son Işık etkinliği; 12 sıra, 3+3 koltuk, afiş projeksiyonlu oturma görünümü, QR kart ve üye başına tek bilet.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b2b">
+  <meta name="description" content="GAU Marine Club — Son Işık etkinlik katılım ve koltuk kartı sistemi.">
+  <title>GAU MARINE CLUB · DUNYANIN UZAK UCU</title>
+  <link rel="icon" href="/assets/gau-marine-club-logo.webp" type="image/webp">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="ocean-grid" aria-hidden="true"></div>
+  <div class="ambient-glow glow-a" aria-hidden="true"></div>
+  <div class="ambient-glow glow-b" aria-hidden="true"></div>
+
+  <header class="sitebar">
+    <a class="brand" href="/" aria-label="GAU Marine Club ana sayfa">
+      <span class="brand-symbol" aria-hidden="true"><img src="/assets/gau-marine-club-logo.webp" alt=""></span>
+      <span class="brand-wordmark"><strong>GAU <i>MARINE CLUB</i></strong><small>GIRNE AMERICAN UNIVERSITY</small></span>
+    </a>
+    <div class="sitebar-right">
+      <span class="event-chip"><span></span> DUNYANIN UZAK UCU FİLM ETKİNLİĞİ</span>
+      <button class="nav-card-button" id="navCardButton" type="button" hidden> <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4" width="15" height="12" rx="2"/><path d="M2.5 8h15M6 12h3"/></svg> Kartım</button>
+      <a class="admin-link" href="/admin">Yönetim <span>↗</span></a>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <section class="screen welcome-screen active" id="welcomeScreen" aria-labelledby="welcomeTitle">
+      <div class="welcome-topline"><span>GAU MARINE CLUB / 01</span><span>KYRENIA · NORTH CYPRUS</span></div>
+      <div class="welcome-hero">
+        <div class="welcome-copy">
+          <div class="welcome-kicker"><span class="kicker-line"></span> GAU MARINE CLUB · ÖZEL GÖSTERİM</div>
+          <h1 id="welcomeTitle">Hoş<br><em>geldiniz.</em></h1>
+          <p class="welcome-lead">Aynı deniz, aynı hikâye, aynı perdede buluşma.</p>
+          <p class="welcome-description">Son Işık gösterimine hoş geldin. Katılım kaydını tamamla, salon planından yerini seç ve girişte kullanacağın dijital kartını oluştur.</p>
+          <div class="welcome-signature"><span class="signature-icon">✦</span><span>Önce katılımcı bilgileri. Ardından koltuk seçimi ve QR kartın.</span></div>
+        </div>
+        <div class="welcome-art">
+          <div class="art-index"><span>GAU MARINE CLUB</span><b>FILM NIGHT · 01</b></div>
+          <figure class="poster-card">
+            <img id="eventPoster" src="/assets/son-isik-poster.webp" alt="Dünyanın Uzak Ucu film gecesi afişi">
+          </figure>
+          <div class="art-coordinate"><span>DUNYANIN UZAK UCU</span><span>·</span><span>DENİZCİLİK KULÜBÜ ETKİNLİĞİ</span></div>
+        </div>
+      </div>
+
+      <div class="entry-panel">
+        <div class="entry-heading"><div><span class="section-overline">KATILIMCI GİRİŞİ</span><h2>Nasıl devam edelim?</h2></div><p>Devam etmek için sana uygun seçeneği işaretle.</p></div>
+        <div class="entry-options">
+          <button class="entry-option" id="memberStart" type="button">
+            <span class="entry-option-icon member-icon"><svg viewBox="0 0 28 28" fill="none"><circle cx="14" cy="9" r="4.2"/><path d="M5.5 23c.8-4.1 3.8-6.2 8.5-6.2s7.7 2.1 8.5 6.2"/><path d="M20.5 6.2h4M22.5 4.2v4"/></svg></span>
+            <span class="entry-option-copy"><b>Kulüp üyesiyim</b><small>Adını ve soyadını girerek devam et.</small></span><span class="entry-arrow">↗</span>
+          </button>
+          <button class="entry-option" id="guestStart" type="button">
+            <span class="entry-option-icon guest-icon"><svg viewBox="0 0 28 28" fill="none"><circle cx="14" cy="9" r="4.2"/><path d="M5.5 23c.8-4.1 3.8-6.2 8.5-6.2s7.7 2.1 8.5 6.2"/><path d="M21 5.2v5.6M18.2 8h5.6"/></svg></span>
+            <span class="entry-option-copy"><b>Misafir katılımcıyım</b><small>Ad, soyad ve telefon numaranı gir.</small></span><span class="entry-arrow">↗</span>
+          </button>
+          <button class="entry-option card-entry-option" id="cardStart" type="button">
+            <span class="entry-option-icon card-icon"><svg viewBox="0 0 28 28" fill="none"><rect x="3.5" y="5.5" width="21" height="17" rx="3"/><path d="M3.5 11h21M8 16h5M8 19h2"/><path d="m18 16 2 2 3-4"/></svg></span>
+            <span class="entry-option-copy"><b>Kartım var</b><small>Daha önce oluşturduğun QR kartı aç.</small></span><span class="entry-arrow">↗</span>
+          </button>
+        </div>
+        <div class="resume-strip" id="resumePanel" hidden><span class="resume-dot"></span><div><b>Bilgilerin kayıtlı.</b><small>Koltuk seçimine kaldığın yerden devam edebilirsin.</small></div><button type="button" id="resumeButton">DEVAM ET ↗</button></div>
+        <div class="welcome-bottom"><span>01 — HOŞ GELDİN</span><span>GAU MARINE CLUB CODING.</span><span>02 — KATILIMCI BİLGİLERİ</span></div>
+      </div>
+    </section>
+
+    <section class="screen profile-screen" id="profileScreen" hidden aria-labelledby="profileTitle">
+      <button class="back-link" type="button" id="profileBack">← Ana ekrana dön</button>
+      <div class="flow-heading"><span class="section-overline" id="profileStepLabel">02 / 04 · KATILIMCI BİLGİLERİ</span><h1 id="profileTitle">Seni <em>tanıyalım.</em></h1><p id="profileIntro">Kulüp etkinlik kartını hazırlamak için bilgilerini gir.</p></div>
+      <div class="profile-card">
+        <div class="profile-card-top"><div class="profile-avatar"><svg viewBox="0 0 42 42" fill="none" aria-hidden="true"><circle cx="21" cy="13.5" r="6.5"/><path d="M7 36c1.4-7.5 6.1-11.2 14-11.2S33.6 28.5 35 36"/><path d="M5 8h5M7.5 5.5v5"/></svg></div><div><b id="profileTypeTitle">Kulüp üyesi kaydı</b><small>Bilgilerin etkinlik rezervasyonu için saklanır.</small></div><span class="profile-step-mark">02</span></div>
+        <form id="profileForm" novalidate>
+          <div class="name-fields">
+            <label class="input-field"><span>ADIN</span><input id="firstName" name="firstName" autocomplete="given-name" minlength="2" maxlength="45" required placeholder="Adın"></label>
+            <label class="input-field"><span>SOYADIN</span><input id="lastName" name="lastName" autocomplete="family-name" minlength="2" maxlength="55" required placeholder="Soyadın"></label>
+          </div>
+          <label class="input-field phone-field" id="profilePhoneField"><span>TELEFON NUMARASI</span><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="22" placeholder="+90 5XX XXX XX XX"><small>Etkinlik bilgilendirmesi için kullanılacaktır.</small></label>
+          <div class="privacy-box">
+            <div class="privacy-box-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 19 6v5.5c0 4.2-2.7 7.7-7 9.5-4.3-1.8-7-5.3-7-9.5V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <div><b>Kişisel verilerin korunması</b><p>Bilgilerin etkinlik kaydı, koltuk eşleştirmesi ve gerektiğinde organizasyon iletişimi amacıyla kullanılacaktır.</p><button id="openPrivacy" type="button" class="privacy-link">KVKK aydınlatma metnini oku ↗</button></div>
+          </div>
+          <label class="consent-row"><input id="kvkkCheck" type="checkbox" required><span>KVKK aydınlatma metnini okudum ve bilgilerimin bu etkinlik kaydı amacıyla işlenmesine ilişkin bilgilendirildim.</span></label>
+          <p class="form-error" id="profileError" role="alert"></p>
+          <button class="primary-button full-button" id="saveProfileButton" type="submit"><span>BİLGİLERİMİ KAYDET VE DEVAM ET</span><b>↗</b></button>
+        </form>
+        <div class="profile-foot">GAU MARINE CLUB CODING.</div>
+      </div>
+    </section>
+
+    <section class="screen lookup-screen" id="cardLookupScreen" hidden aria-labelledby="lookupTitle">
+      <button class="back-link" type="button" id="lookupBack">← Ana ekrana dön</button>
+      <div class="lookup-card">
+        <div class="lookup-symbol"><svg viewBox="0 0 52 52" fill="none" aria-hidden="true"><rect x="5" y="10" width="42" height="32" rx="5"/><path d="M5 20h42M13 29h10M13 35h5"/><path d="m33 28 4 4 7-9"/></svg></div>
+        <span class="section-overline">GAU MARINE CLUB / MEMBER PASS</span>
+        <h1 id="lookupTitle">Kartını <em>aç.</em></h1>
+        <p>Daha önce oluşturduğun kart numarasını yaz. QR kartın ve koltuk bilgilerin burada görüntülensin.</p>
+        <form id="cardLookupForm"><label class="input-field"><span>KART NUMARASI</span><input id="cardNumberInput" name="cardNumber" autocomplete="off" autocapitalize="characters" maxlength="28" placeholder="GMC-XXXXX-XXXXX-XXXXX-XXXXX" required></label><p class="form-error" id="lookupError" role="alert"></p><button class="primary-button full-button" type="submit"><span>KARTIMI GÖSTER</span><b>↗</b></button></form>
+        <div class="lookup-note"><span>◇</span> Kart numaran sana özeldir. Başkalarıyla paylaşma.</div>
+      </div>
+    </section>
+
+    <section class="screen card-screen" id="memberCardScreen" hidden aria-labelledby="cardPageTitle">
+      <div class="card-page-head"><button class="back-link" type="button" id="cardBack">← Ana ekrana dön</button><span class="section-overline">GAU MARINE CLUB / DIGITAL PASS</span></div>
+      <div class="digital-pass-wrap">
+        <div class="digital-pass">
+          <div class="pass-topline"><span>GAU <b>MARINE CLUB</b></span><span>DUNYANIN UZAK UCU · 2026</span></div>
+          <div class="pass-body">
+            <div class="pass-person"><span class="pass-label">KATILIMCI KARTI</span><h1 id="cardPageTitle">Hoş geldin.</h1><p id="cardMemberType">KULÜP ÜYESİ</p></div>
+            <div class="pass-crest"><img src="/assets/gau-marine-club-logo.webp" alt="GAU Marine Club logosu"></div>
+          </div>
+          <div class="pass-event"><span>ETKİNLİK</span><b>DUNYANIN UZAK UCU</b><small>UFKUN ARDINDA BULUŞUYORUZ</small></div>
+          <div class="pass-bottom"><div><span>AD SOYAD</span><b id="cardHolderName">—</b></div><div><span>KART NUMARASI</span><b id="cardHolderNumber">—</b></div></div>
+          <div class="pass-watermark">GMC</div>
+        </div>
+        <div class="pass-ticket-info">
+          <div class="ticket-info-heading"><span class="section-overline">KATILIM DETAYLARI</span><span class="confirmed-pill"><i></i> KAYIT ONAYLANDI</span></div>
+          <div class="ticket-info-grid"><div><small>GÖSTERİM TARİHİ</small><b id="cardDate">—</b></div><div><small>SAAT</small><b id="cardTime">—</b></div><div><small>KOLTUKLAR</small><b id="cardSeats">—</b></div><div><small>REZERVASYON KODU</small><b id="cardReservationCode">—</b></div></div>
+          <div class="qr-panel"><div class="qr-frame"><img id="cardQr" src="" alt="Dijital katılım kartı QR kodu"></div><div><b>QR KATILIM KODUN</b><p>Etkinlik girişinde bu QR kodu göster. Kartına tekrar ulaşmak için kart numaranı sakla.</p><button id="copyCardNumber" class="text-action" type="button">Kart numarasını kopyala ↗</button></div></div>
+          <div class="pass-actions"><button id="printCard" class="secondary-button" type="button">KARTI YAZDIR <span>↗</span></button><button id="backToWelcome" class="primary-button" type="button"><span>TAMAM</span><b>✓</b></button></div>
+        </div>
+      </div>
+      <p class="card-security-note">Bu kartı kaybetme. Daha sonra ana ekrandaki “Kartım var” alanından aynı kart numarasıyla açabilirsin.</p>
+      <div class="card-page-credit">GAU MARINE CLUB CODING.</div>
+    </section>
+
+    <section class="screen booking-screen" id="bookingScreen" hidden aria-labelledby="bookingTitle">
+      <div class="booking-header">
+        <div><button class="back-link" type="button" id="bookingBack">← Ana ekrana dön</button><span class="section-overline">KATILIMCI REZERVASYONU</span><h1 id="bookingTitle">Yerini <em>seç.</em></h1><p>Önce gösterim tarihini ve saatini belirle. Ardından salon planından koltuğunu seç; son adımda QR katılım kartın hazırlanacak.</p></div>
+        <div class="attendee-mini-card"><span class="mini-avatar"><svg viewBox="0 0 22 22" fill="none"><circle cx="11" cy="7" r="3.2"/><path d="M4 19c.6-3.6 2.9-5.3 7-5.3s6.4 1.7 7 5.3"/></svg></span><span><small>KATILIMCI</small><b id="bookingAttendeeName">—</b></span><button id="changeAttendee" type="button" title="Katılımcı bilgilerini değiştir">↗</button></div>
+      </div>
+
+      <nav class="booking-stepper" aria-label="Rezervasyon adımları">
+        <div class="stepper-item is-complete"><span>1</span><div><b>Katılımcı</b><small>Bilgilerin kaydedildi</small></div></div>
+        <i aria-hidden="true"></i>
+        <div class="stepper-item is-current"><span>2</span><div><b>Tarih ve saat</b><small>Gösterimini belirle</small></div></div>
+        <i aria-hidden="true"></i>
+        <div class="stepper-item"><span>3</span><div><b>Koltuk</b><small>Salon planından seç</small></div></div>
+        <i aria-hidden="true"></i>
+        <div class="stepper-item"><span>4</span><div><b>QR kart</b><small>Kartını oluştur</small></div></div>
+      </nav>
+
+      <div class="booking-controls">
+        <div class="date-picker-wrap"><span class="field-label">01 · ETKİNLİK TARİHİ</span><small class="field-hint">Katılacağın günü seç.</small><div class="date-list" id="dateList" role="group" aria-label="Etkinlik tarihi"></div></div>
+        <div class="session-picker-wrap"><span class="field-label">02 · GÖSTERİM SAATİ</span><small class="field-hint">Uygun saatlerden birini seç.</small><div class="session-list" id="sessionList" role="group" aria-label="Gösterim saati"><button class="session-button active" data-time="13:30" type="button"><b>13:30</b><small>GÜNDÜZ</small></button><button class="session-button" data-time="16:15" type="button"><b>16:15</b><small>İKİNDİ</small></button><button class="session-button" data-time="19:00" type="button"><b>19:00</b><small>AKŞAM</small></button><button class="session-button" data-time="21:45" type="button"><b>21:45</b><small>GECE</small></button></div></div>
+      </div>
+
+      <div class="booking-layout">
+        <section class="hall-panel">
+          <div class="hall-panel-head"><div><span class="hall-overline">DUNYANIN UZAK UCU · KATILIMCI SALONU</span><h2>Koltuk planı</h2><p class="hall-subtitle">A sırası perdeye en yakın, L sırası en arkadadır. 1–3 sol blokta, 4–6 sağ blokta; ortada boş koridor bulunur.</p></div><div class="hall-head-right"><span class="seats-total">72 KOLTUK · 12 SIRA</span><button id="resetView" class="reset-view" type="button" aria-label="Salon görünümünü sıfırla" title="Görünümü sıfırla">⤢</button></div></div>
+          <div class="hall-canvas-wrap" id="canvasWrap">
+            <canvas id="theatreCanvas" aria-label="12 sıra, her sırada solda üç ve sağda üç olmak üzere toplam 72 koltuk. Ortada boş koridor bulunur. Koltuk seçmek için üzerine dokunun."></canvas>
+            <div class="canvas-top-left">DUNYANIN UZAK UCU <span>/</span> SALON PLANI</div><div class="canvas-top-right"><i></i> 72 KOLTUK · CANLI DURUM</div>
+            <div class="canvas-foot-left" id="canvasCaption">12 SIRA · SOL 3 + SAĞ 3 · 72 TOPLAM</div>
+            <div class="seat-tooltip" id="seatTooltip" hidden></div>
+            <div class="seat-view-panel" id="viewReturn" hidden><span>OTURMA AÇISI · PERDE GÖRÜŞÜ</span><b id="viewSeatName">A1</b><small>Seçtiğin koltuktan, göz hizasında perdeyi görüyorsun. Önündeki koltuklar bu ön izlemede görünmez.</small><button id="returnOverview" type="button">← KOLTUK PLANINA DÖN</button></div>
+            <div class="canvas-loading" id="canvasLoading"><span></span> SALON HAZIRLANIYOR</div>
+          </div>
+          <div id="accessibleSeatPicker" class="sr-only" aria-label="Klavye ile koltuk seçimi"></div>
+          <div class="hall-panel-foot"><div class="legend"><span><i class="legend-dot available"></i> Müsait</span><span><i class="legend-dot selected"></i> Seçili</span><span><i class="legend-dot occupied"></i> Rezerve</span></div><div class="hall-directions"><span><b>1</b> Koltuğa dokun</span><span><b>2</b> Oturma açısını incele</span><span><b>3</b> Salon planına dönüp diğerlerini seç</span></div></div>
+        </section>
+        <aside class="selection-panel">
+          <span class="section-overline">03 · KOLTUK SEÇİMİ</span>
+          <div class="selection-number"><b id="seatCount">0 / 6</b><span id="seatLimitLabel">EN FAZLA 6 KOLTUK</span></div>
+          <h2>Yerini<br><em>ayır.</em></h2>
+          <p id="selectionDescription">Misafir katılımcılar tek rezervasyonda en fazla 6 koltuk seçebilir.</p>
+          <div class="chosen-seats-box"><div class="chosen-seats-head"><span>SEÇTİĞİN KOLTUKLAR</span><b id="selectedTotalLabel">0 KOLTUK</b></div><div id="selectedSeats" class="selected-seats"><span class="selection-empty">Henüz koltuk seçmedin.</span></div></div>
+          <div class="free-entry-note"><span class="free-entry-icon">✳</span><div><b>ÜCRETSİZ KATILIM</b><small>Bu etkinlik için bilet ücreti alınmaz. Dijital kartın girişte kullanılacaktır.</small></div></div>
+          <div class="selection-summary"><span>SEÇİLEN KOLTUK</span><b id="totalPrice">0 / 6</b></div>
+          <button id="continueButton" class="primary-button reserve-button" type="button" disabled><span>QR KARTIMI HAZIRLA</span><b>↗</b></button>
+          <small class="selection-help">Seçimini tamamladığında son kontrol ekranına geçip QR katılım kartını oluştur.</small>
+        </aside>
+      </div>
+      <footer class="booking-footer"><span>GAU MARINE CLUB CODING.</span><span>DUNYANIN UZAK UCU · FİLM ETKİNLİĞİ</span><button type="button" id="bookingCardButton">KARTIM VAR ↗</button></footer>
+    </section>
+  </main>
+
+  <footer class="global-footer"><span>© GAU MARINE CLUB</span><span>GAU MARINE CLUB CODING.</span><a href="/admin">YÖNETİM ↗</a></footer>
+
+  <div class="modal-backdrop" id="ticketModal" hidden>
+    <section class="ticket-modal" role="dialog" aria-modal="true" aria-labelledby="ticketModalTitle">
+      <button class="modal-close" type="button" id="closeTicketModal" aria-label="Kapat">×</button>
+      <span class="section-overline">SON ADIM / DİJİTAL KART</span>
+      <h2 id="ticketModalTitle">Kartını <em>hazırlayalım.</em></h2>
+      <p>Katılımcı bilgilerini ve koltuklarını kontrol et. Bilgilerin doğruysa QR katılım kartını oluştur.</p>
+      <div class="ticket-confirm-summary"><div><small>KATILIMCI</small><b id="confirmAttendeeName">—</b></div><div><small>ÜYELİK</small><b id="confirmMemberType">—</b></div><div><small>GÖSTERİM</small><b id="confirmSession">—</b></div><div><small>KOLTUKLAR</small><b id="confirmSeats">—</b></div></div>
+      <label id="finalPhoneField" class="input-field final-phone-field" hidden><span>ETKİNLİK GÜNÜ İLETİŞİM TELEFONU <small>İSTEĞE BAĞLI</small></span><input id="finalPhone" type="tel" autocomplete="tel" placeholder="+90 5XX XXX XX XX"></label>
+      <label class="consent-row final-confirm-row"><input id="confirmInfoCheck" type="checkbox"><span>Katılımcı bilgilerimin ve seçtiğim koltukların doğru olduğunu onaylıyorum.</span></label>
+      <p class="form-error" id="ticketError" role="alert"></p>
+      <button id="createCardButton" class="primary-button full-button" type="button"><span>QR KARTIMI OLUŞTUR</span><b>↗</b></button>
+      <div class="ticket-modal-foot">GAU MARINE CLUB CODING.</div>
+    </section>
+  </div>
+
+  <div class="privacy-modal-backdrop" id="privacyModal" hidden>
+    <section class="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
+      <button class="modal-close" id="closePrivacy" type="button" aria-label="Kapat">×</button>
+      <span class="section-overline">KİŞİSEL VERİLERİN KORUNMASI</span>
+      <h2 id="privacyTitle">KVKK <em>aydınlatma metni.</em></h2>
+      <div class="privacy-scroll">
+        <p><b>Veri sorumlusu:</b> GAU Marine Club etkinlik organizasyonu. Yayına alınmadan önce veri sorumlusu sıfatını taşıyan resmi kurum/tüzel kişi adı ve güncel iletişim bilgileri organizatör tarafından doğrulanıp bu metne eklenmelidir.</p>
+        <p><b>İşlenen veriler:</b> Kulüp üyeleri için ad ve soyad; misafir katılımcılar için ad, soyad ve telefon numarası; tüm katılımcılar için üyelik türü, seçilen koltuk, etkinlik seansı, kayıt ve aydınlatma metninin görüntülendiğine ilişkin zaman bilgisi.</p>
+        <p><b>İşleme amaçları:</b> Etkinlik katılımcı kaydının oluşturulması, koltukların eşleştirilmesi, girişte dijital kartın doğrulanması ve gerekli etkinlik organizasyonu iletişiminin yürütülmesi.</p>
+        <p><b>Aktarım ve erişim:</b> Veriler, etkinliğin yürütülmesi için yetkilendirilmiş organizasyon ekibinin erişimiyle sınırlı tutulmalıdır. Kanuni yükümlülükler dışında üçüncü kişilere aktarım yapılmaması hedeflenir.</p>
+        <p><b>Saklama süresi:</b> Etkinlik ve giriş doğrulaması tamamlandıktan sonra, olası organizasyon itirazlarının sonuçlandırılması için gerekli makul süre boyunca saklanır; ardından silinir veya anonimleştirilir. Kesin saklama süresi yayından önce veri sorumlusu tarafından belirlenmelidir.</p>
+        <p><b>Haklarınız:</b> Uygulanabilir mevzuat kapsamında kişisel verilerinize erişme, düzeltme, silinmesini isteme ve işlenmesine itiraz etme hakları için etkinlik organizasyonuna başvurabilirsiniz. Resmi başvuru e-posta/adres bilgisi organizatör tarafından yayından önce eklenmelidir.</p>
+        <p class="privacy-caution">Bu metin proje için hazırlanmış örnek aydınlatma metnidir; resmi veri sorumlusu bilgileri, hukuki dayanak, saklama süresi ve başvuru kanalı organizatör tarafından doğrulanmadan hukuki olarak tamamlanmış kabul edilmemelidir.</p>
+      </div>
+      <button class="primary-button full-button" id="privacyDone" type="button"><span>OKUDUM, GERİ DÖN</span><b>✓</b></button>
+      <div class="ticket-modal-foot">GAU MARINE CLUB CODING.</div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

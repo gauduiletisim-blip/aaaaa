@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1150">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#071624"/><stop offset=".48" stop-color="#154456"/><stop offset=".76" stop-color="#d09b70"/><stop offset="1" stop-color="#162d3d"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#286077"/><stop offset="1" stop-color="#071a2a"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#ffe5bd" stop-opacity=".95"/><stop offset="1" stop-color="#e9a879" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam"><stop stop-color="#f6d5aa" stop-opacity=".3"/><stop offset="1" stop-color="#f6d5aa" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="900" height="1150" fill="url(#sky)"/>
+  <circle cx="624" cy="414" r="260" fill="url(#sun)"/>
+  <circle cx="624" cy="414" r="78" fill="#f3cfaa" opacity=".84"/>
+  <path d="M0 615Q150 574 300 612T600 600T900 610V1150H0Z" fill="url(#sea)"/>
+  <path d="M0 707Q190 670 360 715T700 700T900 708M0 790Q210 754 390 793T760 780T900 787M0 905Q180 872 365 910T730 895T900 905" fill="none" stroke="#d6b18b" stroke-opacity=".28" stroke-width="3"/>
+  <path d="M0 1000Q180 962 360 1005T720 992T900 1000" fill="none" stroke="#9bc1c9" stroke-opacity=".2" stroke-width="2"/>
+  <path d="M197 733L261 733L277 981L179 981Z" fill="#091a28"/>
+  <path d="M186 733L272 733L250 667L208 667Z" fill="#0b1f2c"/>
+  <path d="M199 668L260 668L252 642L207 642Z" fill="#e0c19d"/>
+  <path d="M211 642V590L248 590V642Z" fill="#10293a"/>
+  <path d="M205 590L254 590L246 564L213 564Z" fill="#d4ad83"/>
+  <path d="M220 563V538H240V563Z" fill="#0d2331"/>
+  <path d="M209 590L250 590L262 603L197 603Z" fill="#0c1d2a"/>
+  <path d="M235 570L780 460L790 470L236 585Z" fill="url(#beam)"/>
+  <path d="M0 1040Q190 1002 390 1048T780 1037T900 1043V1150H0Z" fill="#061522" opacity=".9"/>
+  <g fill="#f0d0aa" opacity=".75"><circle cx="90" cy="170" r="2"/><circle cx="182" cy="236" r="1.8"/><circle cx="775" cy="188" r="2"/><circle cx="712" cy="258" r="1.5"/><circle cx="410" cy="148" r="1.6"/></g>
+  <path d="M70 80H830M70 1070H830" stroke="#e4c5a0" stroke-opacity=".35"/>
+  <text x="78" y="128" fill="#e4c5a0" font-family="Arial,sans-serif" font-size="21" letter-spacing="8">GAU MARINE CLUB</text>
+  <text x="78" y="960" fill="#fff1dc" font-family="Georgia,serif" font-size="100" letter-spacing="7">SON IŞIK</text>
+  <text x="83" y="1008" fill="#e7c8a5" font-family="Arial,sans-serif" font-size="18" letter-spacing="7">UFKUN ARDINDA BULUŞUYORUZ</text>
+</svg>
